@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bathroom Essentials | Premium Bathroom Accessories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb; /* Royal Blue */
+            --secondary: #dc2626; /* Red for discounts */
+            --accent: #0ea5e9;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --border: #e5e7eb;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+            --radius: 8px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--bg-white);
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background-color: #b91c1c;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            font-size: 2rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        /* Header Styles */
+        .top-bar {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.5rem 0;
+            font-size: 0.875rem;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-info {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .top-info span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--text-dark);
+        }
+
+        .search-bar {
+            flex: 1;
+            max-width: 500px;
+            margin: 0 2rem;
+            position: relative;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 0.75rem 1rem 0.75rem 2.75rem;
+            border: 1px solid var(--border);
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition);
+        }
+
+        .search-bar input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .search-bar i {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-light);
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .icon-item:hover {
+            color: var(--primary);
+        }
+
+        .icon-item i {
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .icon-text {
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -5px;
+            background-color: var(--secondary);
+            color: white;
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Hero Carousel */
+        .hero {
+            margin-bottom: 3rem;
+        }
+
+        .carousel {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            height: 500px;
+        }
+
+        .carousel-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding-left: 5%;
+        }
+
+        .carousel-slide.active {
+            opacity: 1;
+        }
+
+        .slide-content {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 2.5rem;
+            border-radius: var(--radius);
+            max-width: 500px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .slide-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .slide-content p {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.8);
+            color: var(--text-dark);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1.25rem;
+        }
+
+        .carousel-btn:hover {
+            background-color: var(--bg-white);
+            box-shadow: var(--shadow);
+        }
+
+        .carousel-btn.prev {
+            left: 20px;
+        }
+
+        .carousel-btn.next {
+            right: 20px;
+        }
+
+        .carousel-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .carousel-dot.active {
+            background-color: var(--bg-white);
+            transform: scale(1.2);
+        }
+
+        /* Categories Strip */
+        .categories {
+            margin-bottom: 3rem;
+        }
+
+        .categories-container {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1.5rem;
+        }
+
+        .category-card {
+            background-color: var(--bg-white);
+            border-radius: var(--radius);
+            padding: 1.5rem 1rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .category-icon {
+            width: 60px;
+            height: 60px;
+            background-color: #dbeafe;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+
+        .category-card h3 {
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Main Shop Section */
+        .shop-section {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        /* Filters Sidebar */
+        .filters {
+            width: 250px;
+            flex-shrink: 0;
+            background-color: var(--bg-white);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            align-self: flex-start;
+            position: sticky;
+            top: 140px;
+            max-height: calc(100vh - 160px);
+            overflow-y: auto;
+        }
+
+        .filter-section {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .filter-section:last-child {
+            border-bottom: none;
+        }
+
+        .filter-title {
+            font-size: 1.125rem;
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .filter-options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .filter-option {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .filter-option input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--primary);
+        }
+
+        .color-option {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 2px solid var(--border);
+            cursor: pointer;
+        }
+
+        .color-option.selected {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+        }
+
+        .price-slider {
+            width: 100%;
+            margin: 1rem 0;
+        }
+
+        .price-range {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 0.5rem;
+            font-size: 0.875rem;
+        }
+
+        /* Product Grid */
+        .products {
+            flex: 1;
+        }
+
+        .products-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .sort-select {
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .product-card {
+            background-color: var(--bg-white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .product-image {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .wishlist-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 36px;
+            height: 36px;
+            background-color: var(--bg-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1.125rem;
+            color: var(--text-light);
+        }
+
+        .wishlist-btn:hover, .wishlist-btn.active {
+            color: var(--secondary);
+        }
+
+        .discount-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--secondary);
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .product-info {
+            padding: 1.25rem;
+        }
+
+        .product-category {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            margin-bottom: 0.25rem;
+        }
+
+        .product-name {
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+            height: 2.5rem;
+            overflow: hidden;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .rating-stars {
+            color: #fbbf24;
+        }
+
+        .rating-count {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        .stock-status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.875rem;
+        }
+
+        .stock-status.in-stock {
+            color: #10b981;
+        }
+
+        .stock-status.out-of-stock {
+            color: var(--secondary);
+        }
+
+        .price {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        .new-price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--secondary);
+        }
+
+        .emi {
+            font-size: 0.75rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .add-to-cart {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .add-to-cart:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: var(--bg-light);
+            padding: 3rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .features-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: var(--primary);
+            font-size: 1.75rem;
+            box-shadow: var(--shadow);
+        }
+
+        .feature-item h3 {
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-item p {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            margin-bottom: 3rem;
+        }
+
+        .testimonial-container {
+            position: relative;
+            overflow: hidden;
+            padding: 2rem 0;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .testimonial-slide {
+            flex: 0 0 33.333%;
+            padding: 0 1rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--bg-white);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .user-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 1rem;
+            background-color: #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .testimonial-rating {
+            color: #fbbf24;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+        }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-nav-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--bg-white);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .testimonial-nav-btn:hover {
+            background-color: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            color: white;
+            padding: 3rem 0;
+            margin-bottom: 3rem;
+            border-radius: var(--radius);
+        }
+
+        .newsletter-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .newsletter h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter p {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 0.875rem 1rem;
+            border: none;
+            border-radius: var(--radius) 0 0 var(--radius);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .newsletter-form input:focus {
+            outline: none;
+        }
+
+        .newsletter-form button {
+            border-radius: 0 var(--radius) var(--radius) 0;
+            border: none;
+            background-color: var(--secondary);
+            color: white;
+            padding: 0 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-form button:hover {
+            background-color: #b91c1c;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111827;
+            color: white;
+            padding: 3rem 0 1.5rem;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo span {
+            color: var(--primary);
+        }
+
+        .footer-about p {
+            color: #9ca3af;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #374151;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-icon:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-heading {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: #9ca3af;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .contact-info {
+            color: #9ca3af;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item i {
+            color: var(--primary);
+            margin-top: 3px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+            font-size: 0.875rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .categories-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .product-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .features-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+            
+            .testimonial-slide {
+                flex: 0 0 50%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar {
+                display: none;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+                padding: 1rem;
+            }
+            
+            .search-bar {
+                margin: 0;
+                max-width: 100%;
+                order: 3;
+            }
+            
+            .categories-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            
+            .shop-section {
+                flex-direction: column;
+            }
+            
+            .filters {
+                width: 100%;
+                position: static;
+                max-height: none;
+            }
+            
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .carousel {
+                height: 400px;
+            }
+            
+            .slide-content h2 {
+                font-size: 2rem;
+            }
+            
+            .testimonial-slide {
+                flex: 0 0 100%;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .newsletter-form input,
+            .newsletter-form button {
+                width: 100%;
+                border-radius: var(--radius);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .categories-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .features-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .carousel {
+                height: 300px;
+            }
+            
+            .slide-content {
+                padding: 1.5rem;
+            }
+            
+            .slide-content h2 {
+                font-size: 1.5rem;
+            }
+            
+            .header-icons {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-info">
+                <span><i class="fas fa-headset"></i> 24/7 Support</span>
+                <span><i class="fas fa-truck"></i> Islandwide Delivery within 24–48 hours</span>
+            </div>
+            <div class="top-info">
+                <span><i class="fas fa-phone"></i> +1 (800) 555-BATH</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container container">
+            <a href="#" class="logo">Bathroom<span>Essentials</span></a>
+            
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search for bathroom accessories...">
+            </div>
+            
+            <div class="header-icons">
+                <div class="icon-item">
+                    <i class="fas fa-user"></i>
+                    <span class="icon-text">Account</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fas fa-heart"></i>
+                    <span class="icon-text">Wishlist</span>
+                </div>
+                <div class="icon-item">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="icon-text">Cart</span>
+                    <span class="cart-count">3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero container">
+        <div class="carousel">
+            <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-content">
+                    <h2>Upgrade Your Bathroom</h2>
+                    <p>Discover premium accessories that combine style with functionality for your modern bathroom.</p>
+                    <button class="btn">Shop Now</button>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-content">
+                    <h2>Smart Storage Solutions</h2>
+                    <p>Maximize your bathroom space with our innovative organizers and storage systems.</p>
+                    <button class="btn">Explore Storage</button>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                <div class="slide-content">
+                    <h2>Modern Bathroom Living</h2>
+                    <p>Transform your bathroom into a sanctuary with our premium accessories and tools.</p>
+                    <button class="btn">View Collection</button>
+                </div>
+            </div>
+            
+            <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+            
+            <div class="carousel-dots">
+                <div class="carousel-dot active"></div>
+                <div class="carousel-dot"></div>
+                <div class="carousel-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Strip -->
+    <section class="categories container">
+        <h2 class="section-title">Shop By Category</h2>
+        <div class="categories-container">
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-box-open"></i>
+                </div>
+                <h3>Storage</h3>
+                <p>Racks & Shelves</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-broom"></i>
+                </div>
+                <h3>Cleaning</h3>
+                <p>Mops & Tools</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-toolbox"></i>
+                </div>
+                <h3>Organizers</h3>
+                <p>Bathroom Systems</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-shower"></i>
+                </div>
+                <h3>Shower Tools</h3>
+                <p>Accessories</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>New Arrivals</h3>
+                <p>Latest Products</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Shop Section -->
+    <section class="shop-section container">
+        <!-- Filters Sidebar -->
+        <aside class="filters">
+            <h2>Filters</h2>
+            
+            <div class="filter-section">
+                <h3 class="filter-title">Price Range</h3>
+                <input type="range" min="0" max="500" value="250" class="price-slider">
+                <div class="price-range">
+                    <span>$0</span>
+                    <span>$500</span>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <h3 class="filter-title">Categories</h3>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="storage" checked>
+                        <label for="storage">Storage Racks</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="carts" checked>
+                        <label for="carts">Utility Carts</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="shower">
+                        <label for="shower">Shower Tools</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="cleaning">
+                        <label for="cleaning">Cleaning Tools</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="organizers">
+                        <label for="organizers">Organizers</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <h3 class="filter-title">Color</h3>
+                <div class="filter-options" style="flex-direction: row; flex-wrap: wrap; gap: 0.5rem;">
+                    <div class="color-option selected" style="background-color: #ffffff;" title="White"></div>
+                    <div class="color-option" style="background-color: #d1d5db;" title="Gray"></div>
+                    <div class="color-option" style="background-color: #1f2937;" title="Black"></div>
+                    <div class="color-option" style="background-color: #3b82f6;" title="Blue"></div>
+                    <div class="color-option" style="background-color: #10b981;" title="Green"></div>
+                    <div class="color-option" style="background-color: #f59e0b;" title="Gold"></div>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <h3 class="filter-title">Availability</h3>
+                <div class="filter-options">
+                    <div class="filter-option">
+                        <input type="checkbox" id="stock" checked>
+                        <label for="stock">In Stock Only</label>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="btn" style="width: 100%; margin-top: 1rem;">Apply Filters</button>
+        </aside>
+        
+        <!-- Product Grid -->
+        <div class="products">
+            <div class="products-header">
+                <h2>Bathroom Accessories</h2>
+                <select class="sort-select">
+                    <option>Sort by: Featured</option>
+                    <option>Sort by: Price Low to High</option>
+                    <option>Sort by: Price High to Low</option>
+                    <option>Sort by: Customer Reviews</option>
+                    <option>Sort by: Newest</option>
+                </select>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228578-9c360e1d8d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Premium Bathroom Storage Rack">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        <div class="discount-badge">-30%</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Storage Rack</div>
+                        <h3 class="product-name">Premium Stainless Steel Bathroom Storage Rack</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(128)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$89.99</span>
+                            <span class="new-price">$62.99</span>
+                        </div>
+                        <div class="emi">or $21/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Bathroom Utility Cart">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        <div class="discount-badge">-20%</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Utility Cart</div>
+                        <h3 class="product-name">3-Tier Rolling Bathroom Utility Cart</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-count">(94)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$75.50</span>
+                            <span class="new-price">$60.40</span>
+                        </div>
+                        <div class="emi">or $20/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583947581924-860bda6a26df?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Shower Caddy">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Shower Tool</div>
+                        <h3 class="product-name">Rustproof Shower Caddy with Hook</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count">(203)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="new-price">$34.99</span>
+                        </div>
+                        <div class="emi">or $12/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594736797933-d0d64d1fe48a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Bathroom Organizer">
+                        <button class="wishlist-btn active"><i class="fas fa-heart"></i></button>
+                        <div class="discount-badge">-50%</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Organizer</div>
+                        <h3 class="product-name">Bamboo Bathroom Countertop Organizer</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$49.99</span>
+                            <span class="new-price">$24.99</span>
+                        </div>
+                        <div class="emi">or $8.33/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Bathroom Mop">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cleaning Tool</div>
+                        <h3 class="product-name">Microfiber Spin Mop with Bucket</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-count">(87)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="new-price">$45.99</span>
+                        </div>
+                        <div class="emi">or $15.33/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1564703048291-bcf7f5dda165?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Towel Rack">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        <div class="discount-badge">-15%</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Storage</div>
+                        <h3 class="product-name">Wall-Mounted Heated Towel Rack</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-count">(241)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$129.99</span>
+                            <span class="new-price">$110.49</span>
+                        </div>
+                        <div class="emi">or $36.83/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Soap Dispenser">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Accessory</div>
+                        <h3 class="product-name">Automatic Sensor Soap Dispenser</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(112)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="new-price">$29.99</span>
+                        </div>
+                        <div class="emi">or $10/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Toilet Brush">
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                        <div class="discount-badge">-25%</div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cleaning Tool</div>
+                        <h3 class="product-name">Modern Toilet Brush with Holder</h3>
+                        <div class="rating">
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-count">(76)</span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i> In Stock
+                        </div>
+                        <div class="price">
+                            <span class="old-price">$24.99</span>
+                            <span class="new-price">$18.74</span>
+                        </div>
+                        <div class="emi">or $6.25/month for 3 months</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-container">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Delivery</h3>
+                    <p>Islandwide delivery within 24-48 hours on all orders above $50</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Secure Payments</h3>
+                    <p>Your payment information is protected with 256-bit SSL encryption</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy on all products, no questions asked</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>Premium materials and craftsmanship with 2-year warranty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials container">
+        <h2 class="section-title">Customer Reviews</h2>
+        <div class="testimonial-container">
+            <div class="testimonial-track">
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The bathroom storage rack transformed my small bathroom! It's sturdy, looks great, and was easy to install."</p>
+                        <h4 class="testimonial-author">Sarah Johnson</h4>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-text">"Fast delivery and excellent quality. The shower caddy has held up perfectly despite daily use for 6 months."</p>
+                        <h4 class="testimonial-author">Michael Chen</h4>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The heated towel rack is a game changer! Worth every penny, especially during winter months."</p>
+                        <h4 class="testimonial-author">Emma Rodriguez</h4>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Excellent customer service when I had a question about installation. Products are high quality and durable."</p>
+                        <h4 class="testimonial-author">David Park</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-nav-btn prev-testimonial"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-nav-btn next-testimonial"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter container">
+        <div class="newsletter-content">
+            <h2>Get Exclusive Bathroom Deals</h2>
+            <p>Subscribe to our newsletter and be the first to know about new arrivals, special promotions, and bathroom organization tips.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Bathroom<span>Essentials</span></div>
+                    <p>We provide premium bathroom accessories that combine functionality with modern design. Our products help transform your bathroom into an organized, stylish space.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 class="footer-heading">Categories</h3>
+                    <ul>
+                        <li><a href="#">Storage Racks</a></li>
+                        <li><a href="#">Utility Carts</a></li>
+                        <li><a href="#">Shower Tools</a></li>
+                        <li><a href="#">Cleaning Tools</a></li>
+                        <li><a href="#">Organizers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="contact-info">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Design Street, Bathroom District, BD 10101</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (800) 555-BATH</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>support@bathroomessentials.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9am-6pm EST</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Bathroom Essentials. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hero Carousel Functionality
+        const carouselSlides = document.querySelectorAll('.carousel-slide');
+        const carouselDots = document.querySelectorAll('.carousel-dot');
+        const prevBtn = document.querySelector('.carousel-btn.prev');
+        const nextBtn = document.querySelector('.carousel-btn.next');
+        let currentSlide = 0;
+        let slideInterval;
+
+        // Function to show a specific slide
+        function showSlide(n) {
+            // Remove active class from all slides and dots
+            carouselSlides.forEach(slide => slide.classList.remove('active'));
+            carouselDots.forEach(dot => dot.classList.remove('active'));
+            
+            // Ensure the slide index is within bounds
+            currentSlide = (n + carouselSlides.length) % carouselSlides.length;
+            
+            // Add active class to current slide and dot
+            carouselSlides[currentSlide].classList.add('active');
+            carouselDots[currentSlide].classList.add('active');
+        }
+
+        // Function to move to next slide
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        // Function to move to previous slide
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        // Initialize auto-sliding
+        function startAutoSlide() {
+            slideInterval = setInterval(nextSlide, 4000);
+        }
+
+        // Stop auto-sliding when user interacts
+        function stopAutoSlide() {
+            clearInterval(slideInterval);
+        }
+
+        // Event Listeners for carousel
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            stopAutoSlide();
+            startAutoSlide();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            stopAutoSlide();
+            startAutoSlide();
+        });
+
+        // Add click events to dots
+        carouselDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+                stopAutoSlide();
+                startAutoSlide();
+            });
+        });
+
+        // Start auto-sliding on page load
+        startAutoSlide();
+
+        // Testimonial Carousel
+        const testimonialTrack = document.querySelector('.testimonial-track');
+        const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+        const prevTestimonialBtn = document.querySelector('.prev-testimonial');
+        const nextTestimonialBtn = document.querySelector('.next-testimonial');
+        let testimonialIndex = 0;
+        const slidesToShow = window.innerWidth < 768 ? 1 : window.innerWidth < 1024 ? 2 : 3;
+        const slideWidth = 100 / slidesToShow;
+
+        // Function to update testimonial position
+        function updateTestimonialPosition() {
+            testimonialTrack.style.transform = `translateX(-${testimonialIndex * slideWidth}%)`;
+        }
+
+        // Next testimonial
+        nextTestimonialBtn.addEventListener('click', () => {
+            if (testimonialIndex < testimonialSlides.length - slidesToShow) {
+                testimonialIndex++;
+                updateTestimonialPosition();
+            }
+        });
+
+        // Previous testimonial
+        prevTestimonialBtn.addEventListener('click', () => {
+            if (testimonialIndex > 0) {
+                testimonialIndex--;
+                updateTestimonialPosition();
+            }
+        });
+
+        // Auto-scroll testimonials
+        let testimonialInterval = setInterval(() => {
+            if (testimonialIndex < testimonialSlides.length - slidesToShow) {
+                testimonialIndex++;
+            } else {
+                testimonialIndex = 0;
+            }
+            updateTestimonialPosition();
+        }, 5000);
+
+        // Stop auto-scroll on hover
+        testimonialTrack.addEventListener('mouseenter', () => {
+            clearInterval(testimonialInterval);
+        });
+
+        testimonialTrack.addEventListener('mouseleave', () => {
+            testimonialInterval = setInterval(() => {
+                if (testimonialIndex < testimonialSlides.length - slidesToShow) {
+                    testimonialIndex++;
+                } else {
+                    testimonialIndex = 0;
+                }
+                updateTestimonialPosition();
+            }, 5000);
+        });
+
+        // Wishlist functionality
+        const wishlistBtns = document.querySelectorAll('.wishlist-btn');
+        wishlistBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                if (icon.classList.contains('far')) {
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    this.classList.add('active');
+                } else {
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    this.classList.remove('active');
+                }
+            });
+        });
+
+        // Add to cart functionality
+        const addToCartBtns = document.querySelectorAll('.add-to-cart');
+        const cartCount = document.querySelector('.cart-count');
+        let cartItems = 3; // Starting count
+
+        addToCartBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                cartItems++;
+                cartCount.textContent = cartItems;
+                
+                // Add visual feedback
+                this.textContent = 'Added!';
+                this.style.backgroundColor = '#10b981';
+                
+                // Reset after 1.5 seconds
+                setTimeout(() => {
+                    this.textContent = 'Add to Cart';
+                    this.style.backgroundColor = '';
+                }, 1500);
+            });
+        });
+
+        // Color filter selection
+        const colorOptions = document.querySelectorAll('.color-option');
+        colorOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                colorOptions.forEach(opt => opt.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+
+        // Price range slider
+        const priceSlider = document.querySelector('.price-slider');
+        const priceRange = document.querySelector('.price-range');
+        
+        priceSlider.addEventListener('input', function() {
+            const price = this.value;
+            priceRange.children[0].textContent = `$0`;
+            priceRange.children[1].textContent = `$${price}`;
+        });
+
+        // Newsletter form submission
+        const newsletterForm = document.querySelector('.newsletter-form');
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const emailInput = this.querySelector('input');
+            if (emailInput.value) {
+                alert('Thank you for subscribing to our newsletter!');
+                emailInput.value = '';
+            }
+        });
+
+        // Update testimonial slides on window resize
+        window.addEventListener('resize', () => {
+            const newSlidesToShow = window.innerWidth < 768 ? 1 : window.innerWidth < 1024 ? 2 : 3;
+            if (newSlidesToShow !== slidesToShow) {
+                // Reset position on resize
+                testimonialIndex = 0;
+                updateTestimonialPosition();
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
